@@ -1,0 +1,2458 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Premium cleaning services in Nairobi - residential, commercial, deep cleaning with eco-friendly products. Experience the future of cleaning!">
+    <title>Zurihub Cleaning | Premium Cleaning Services in Nairobi</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap');
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        
+         :root {
+            --primary: #6366f1;
+            --primary-dark: #4f46e5;
+            --primary-light: #818cf8;
+            --accent: #f59e0b;
+            --accent-light: #fbbf24;
+            --dark: #0f172a;
+            --gray-900: #111827;
+            --gray-800: #1f2937;
+            --gray-700: #374151;
+            --gray-600: #4b5563;
+            --gray-500: #6b7280;
+            --gray-400: #9ca3af;
+            --gray-300: #d1d5db;
+            --gray-200: #e5e7eb;
+            --gray-100: #f3f4f6;
+            --white: #ffffff;
+            --success: #10b981;
+            --warning: #f59e0b;
+            --error: #ef4444;
+        }
+        
+        body {
+            font-family: 'Inter', sans-serif;
+            line-height: 1.6;
+            color: var(--gray-800);
+            overflow-x: hidden;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            min-height: 100vh;
+        }
+        /* Glassmorphism utility */
+        
+        .glass {
+            background: rgba(255, 255, 255, 0.1);
+            backdrop-filter: blur(20px);
+            border: 1px solid rgba(255, 255, 255, 0.2);
+            box-shadow: 0 25px 45px rgba(0, 0, 0, 0.1);
+        }
+        
+        .glass-dark {
+            background: rgba(0, 0, 0, 0.1);
+            backdrop-filter: blur(20px);
+            border: 1px solid rgba(255, 255, 255, 0.1);
+        }
+        /* Animated background */
+        
+        .animated-bg {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            z-index: -1;
+            background: linear-gradient(-45deg, #667eea, #764ba2, #f093fb, #f5576c);
+            background-size: 400% 400%;
+            animation: gradientShift 15s ease infinite;
+        }
+        
+        @keyframes gradientShift {
+            0% {
+                background-position: 0% 50%;
+            }
+            50% {
+                background-position: 100% 50%;
+            }
+            100% {
+                background-position: 0% 50%;
+            }
+        }
+        /* Floating particles */
+        
+        .particles {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            z-index: -1;
+            pointer-events: none;
+        }
+        
+        .particle {
+            position: absolute;
+            width: 3px;
+            height: 3px;
+            background: rgba(255, 255, 255, 0.6);
+            border-radius: 50%;
+            animation: float 6s infinite;
+        }
+        
+        @keyframes float {
+            0%,
+            100% {
+                transform: translateY(0px) rotate(0deg);
+                opacity: 1;
+            }
+            50% {
+                transform: translateY(-20px) rotate(180deg);
+                opacity: 0.5;
+            }
+        }
+        /* Header Styles */
+        
+        .top-header {
+            background: rgba(0, 0, 0, 0.1);
+            backdrop-filter: blur(20px);
+            padding: 12px 0;
+            border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+        }
+        
+        .top-header .container {
+            max-width: 1400px;
+            margin: 0 auto;
+            padding: 0 24px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            flex-wrap: wrap;
+            gap: 16px;
+        }
+        
+        .top-header .social-links {
+            display: flex;
+            gap: 16px;
+        }
+        
+        .top-header .social-links a {
+            width: 36px;
+            height: 36px;
+            background: rgba(255, 255, 255, 0.1);
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: white;
+            text-decoration: none;
+            transition: all 0.3s ease;
+            border: 1px solid rgba(255, 255, 255, 0.2);
+        }
+        
+        .top-header .social-links a:hover {
+            background: var(--accent);
+            transform: translateY(-2px) scale(1.1);
+            box-shadow: 0 8px 25px rgba(245, 158, 11, 0.4);
+        }
+        /* REPLACE ALL existing .social-links styles with this complete fix: */
+        
+        .social-links {
+            display: flex;
+            gap: 16px;
+            align-items: center;
+        }
+        
+        .social-links a {
+            width: 40px;
+            height: 40px;
+            background: rgba(255, 255, 255, 0.1);
+            backdrop-filter: blur(10px);
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: white;
+            text-decoration: none;
+            transition: all 0.3s ease;
+            border: 1px solid rgba(255, 255, 255, 0.2);
+            font-size: 16px;
+        }
+        
+        .social-links a:hover {
+            background: var(--accent);
+            color: white;
+            transform: translateY(-2px) scale(1.1);
+            box-shadow: 0 8px 25px rgba(245, 158, 11, 0.4);
+            border-color: var(--accent);
+        }
+        /* Specific colors for different platforms on hover */
+        
+        .social-links a[aria-label="Facebook"]:hover {
+            background: #1877f2;
+            box-shadow: 0 8px 25px rgba(24, 119, 242, 0.4);
+        }
+        
+        .social-links a[aria-label="Instagram"]:hover {
+            background: linear-gradient(45deg, #f09433 0%, #e6683c 25%, #dc2743 50%, #cc2366 75%, #bc1888 100%);
+            box-shadow: 0 8px 25px rgba(188, 24, 136, 0.4);
+        }
+        
+        .social-links a[aria-label="LinkedIn"]:hover {
+            background: #0077b5;
+            box-shadow: 0 8px 25px rgba(0, 119, 181, 0.4);
+        }
+        
+        .social-links a[aria-label="WhatsApp"]:hover {
+            background: #25d366;
+            box-shadow: 0 8px 25px rgba(37, 211, 102, 0.4);
+        }
+        /* Make sure icons are properly centered */
+        
+        .social-links a i {
+            font-size: 16px;
+            line-height: 1;
+        }
+        /* Responsive adjustments */
+        
+        @media (max-width: 640px) {
+            .social-links {
+                justify-content: center;
+                gap: 12px;
+            }
+            .social-links a {
+                width: 36px;
+                height: 36px;
+                font-size: 14px;
+            }
+            .social-links a i {
+                font-size: 14px;
+            }
+        }
+        /*
+        .contact-info {
+            display: flex;
+            gap: 32px;
+            align-items: center;
+        }
+        
+        .contact-info a {
+            color: rgba(255, 255, 255, 0.9);
+            text-decoration: none;
+            font-size: 14px;
+            font-weight: 500;
+            display: flex;
+            align-items: center;
+            gap: 8px;
+            transition: all 0.3s ease;
+        }
+        
+        .contact-info a:hover {
+            color: var(--accent-light);
+            transform: translateY(-1px);
+        }
+        */
+        
+        .header-contact-info {
+            display: flex;
+            gap: 32px;
+            align-items: center;
+        }
+        
+        .header-contact-info a {
+            color: rgba(255, 255, 255, 0.9);
+            text-decoration: none;
+            font-size: 14px;
+            font-weight: 500;
+            display: flex;
+            align-items: center;
+            gap: 8px;
+            transition: all 0.3s ease;
+        }
+        
+        .header-contact-info a:hover {
+            color: var(--accent-light);
+            transform: translateY(-1px);
+        }
+        /* Contact section info (in contact section) 
+        
+        .contact-info {
+            background: linear-gradient(135deg, var(--gray-900) 0%, var(--gray-800) 100%);
+            border-radius: 24px;
+            padding: 48px;
+            color: white;
+            position: relative;
+            overflow: hidden;
+        }
+        
+        .contact-info::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            right: 0;
+            width: 200px;
+            height: 200px;
+            background: linear-gradient(135deg, var(--accent) 0%, var(--accent-light) 100%);
+            border-radius: 50%;
+            opacity: 0.1;
+            transform: translate(50%, -50%);
+        }
+        
+        .contact-info h3 {
+            font-size: 32px;
+            font-weight: 800;
+            margin-bottom: 32px;
+            position: relative;
+            z-index: 2;
+        }
+        
+        */
+        
+        .contact-info .social-links {
+            display: flex;
+            gap: 16px;
+        }
+        
+        .contact-info .social-links a {
+            width: 36px;
+            height: 36px;
+            background: rgba(255, 255, 255, 0.1);
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: white;
+            text-decoration: none;
+            transition: all 0.3s ease;
+            border: 1px solid rgba(255, 255, 255, 0.2);
+        }
+        
+        .contact-info .social-links a:hover {
+            background: var(--accent);
+            transform: translateY(-2px) scale(1.1);
+            box-shadow: 0 8px 25px rgba(245, 158, 11, 0.4);
+        }
+        /* Main Header */
+        
+        .main-header {
+            position: sticky;
+            top: 0;
+            z-index: 1000;
+            background: rgba(255, 255, 255, 0.05);
+            backdrop-filter: blur(30px);
+            border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+            transition: all 0.3s ease;
+        }
+        
+        .main-header.scrolled {
+            background: rgba(255, 255, 255, 0.95);
+            backdrop-filter: blur(20px);
+            box-shadow: 0 10px 40px rgba(0, 0, 0, 0.1);
+        }
+        
+        .main-header.scrolled .nav-link,
+        .main-header.scrolled .logo {
+            color: var(--gray-800);
+        }
+        
+        .header-container {
+            max-width: 1400px;
+            margin: 0 auto;
+            padding: 0 24px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            height: 80px;
+        }
+        
+        .logo {
+            display: flex;
+            align-items: center;
+            gap: 12px;
+            font-size: 28px;
+            font-weight: 800;
+            color: white;
+            text-decoration: none;
+            transition: all 0.3s ease;
+        }
+        
+        .logo i {
+            font-size: 32px;
+            color: var(--accent);
+        }
+        
+        .logo:hover {
+            transform: scale(1.05);
+        }
+        
+        .nav-menu {
+            display: flex;
+            gap: 40px;
+            align-items: center;
+        }
+        
+        .nav-link {
+            color: rgba(255, 255, 255, 0.9);
+            text-decoration: none;
+            font-weight: 500;
+            font-size: 16px;
+            position: relative;
+            transition: all 0.3s ease;
+            padding: 8px 0;
+        }
+        
+        .nav-link::after {
+            content: '';
+            position: absolute;
+            bottom: 0;
+            left: 50%;
+            width: 0;
+            height: 2px;
+            background: var(--accent);
+            transition: all 0.3s ease;
+            transform: translateX(-50%);
+        }
+        
+        .nav-link:hover::after,
+        .nav-link.active::after {
+            width: 100%;
+        }
+        
+        .nav-link:hover,
+        .nav-link.active {
+            color: var(--accent-light);
+        }
+        
+        .cta-btn {
+            background: linear-gradient(135deg, var(--accent) 0%, var(--accent-light) 100%);
+            color: white;
+            padding: 14px 28px;
+            border-radius: 50px;
+            text-decoration: none;
+            font-weight: 600;
+            font-size: 16px;
+            transition: all 0.3s ease;
+            border: none;
+            cursor: pointer;
+            box-shadow: 0 8px 25px rgba(245, 158, 11, 0.3);
+        }
+        
+        .cta-btn:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 15px 40px rgba(245, 158, 11, 0.4);
+        }
+        /* Mobile Menu */
+        
+        .mobile-menu {
+            display: none;
+            color: white;
+            font-size: 24px;
+            cursor: pointer;
+            transition: all 0.3s ease;
+        }
+        
+        .mobile-menu:hover {
+            color: var(--accent);
+        }
+        /* Hero Section */
+        
+        .hero {
+            min-height: 100vh;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            text-align: center;
+            position: relative;
+            overflow: hidden;
+        }
+        
+        .hero-content {
+            max-width: 900px;
+            padding: 0 24px;
+            z-index: 2;
+        }
+        
+        .hero-badge {
+            display: inline-flex;
+            align-items: center;
+            gap: 8px;
+            background: rgba(255, 255, 255, 0.1);
+            backdrop-filter: blur(20px);
+            border: 1px solid rgba(255, 255, 255, 0.2);
+            border-radius: 50px;
+            padding: 12px 24px;
+            color: white;
+            font-size: 14px;
+            font-weight: 500;
+            margin-bottom: 32px;
+            animation: fadeInUp 1s ease 0.2s both;
+        }
+        
+        .hero-badge i {
+            color: var(--accent);
+        }
+        
+        .hero h1 {
+            font-size: 72px;
+            font-weight: 900;
+            color: white;
+            margin-bottom: 24px;
+            line-height: 1.1;
+            animation: fadeInUp 1s ease 0.4s both;
+            background: linear-gradient(135deg, #ffffff 0%, #f8fafc 100%);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+        }
+        
+        .hero p {
+            font-size: 22px;
+            color: rgba(255, 255, 255, 0.8);
+            margin-bottom: 40px;
+            max-width: 600px;
+            margin-left: auto;
+            margin-right: auto;
+            animation: fadeInUp 1s ease 0.6s both;
+        }
+        
+        .hero-buttons {
+            display: flex;
+            gap: 20px;
+            justify-content: center;
+            align-items: center;
+            animation: fadeInUp 1s ease 0.8s both;
+            flex-wrap: wrap;
+        }
+        
+        .btn-primary {
+            background: linear-gradient(135deg, var(--primary) 0%, var(--primary-light) 100%);
+            color: white;
+            padding: 18px 36px;
+            border-radius: 50px;
+            text-decoration: none;
+            font-weight: 600;
+            font-size: 18px;
+            transition: all 0.3s ease;
+            border: none;
+            cursor: pointer;
+            box-shadow: 0 10px 30px rgba(99, 102, 241, 0.4);
+        }
+        
+        .btn-primary:hover {
+            transform: translateY(-3px);
+            box-shadow: 0 20px 50px rgba(99, 102, 241, 0.6);
+        }
+        
+        .btn-secondary {
+            background: rgba(255, 255, 255, 0.1);
+            backdrop-filter: blur(20px);
+            color: white;
+            padding: 18px 36px;
+            border-radius: 50px;
+            text-decoration: none;
+            font-weight: 600;
+            font-size: 18px;
+            transition: all 0.3s ease;
+            border: 1px solid rgba(255, 255, 255, 0.3);
+        }
+        
+        .btn-secondary:hover {
+            background: rgba(255, 255, 255, 0.2);
+            transform: translateY(-3px);
+            box-shadow: 0 15px 40px rgba(255, 255, 255, 0.2);
+        }
+        /* Floating elements */
+        
+        .floating-card {
+            position: absolute;
+            background: rgba(255, 255, 255, 0.1);
+            backdrop-filter: blur(20px);
+            border: 1px solid rgba(255, 255, 255, 0.2);
+            border-radius: 20px;
+            padding: 24px;
+            animation: float 6s ease-in-out infinite;
+        }
+        
+        .floating-card-1 {
+            top: 20%;
+            left: 10%;
+            animation-delay: 0s;
+        }
+        
+        .floating-card-2 {
+            top: 60%;
+            right: 10%;
+            animation-delay: 2s;
+        }
+        
+        .floating-card-3 {
+            bottom: 20%;
+            left: 15%;
+            animation-delay: 4s;
+        }
+        /* Section Styles */
+        
+        .section {
+            padding: 120px 0;
+            position: relative;
+        }
+        
+        .container {
+            max-width: 1400px;
+            margin: 0 auto;
+            padding: 0 24px;
+        }
+        
+        .section-header {
+            text-align: center;
+            margin-bottom: 80px;
+        }
+        
+        .section-badge {
+            display: inline-block;
+            background: linear-gradient(135deg, var(--primary) 0%, var(--primary-light) 100%);
+            color: white;
+            padding: 8px 20px;
+            border-radius: 50px;
+            font-size: 14px;
+            font-weight: 600;
+            margin-bottom: 24px;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+        }
+        
+        .section-title {
+            font-size: 56px;
+            font-weight: 800;
+            color: var(--gray-900);
+            margin-bottom: 24px;
+            line-height: 1.1;
+        }
+        
+        .section-subtitle {
+            font-size: 20px;
+            color: var(--gray-600);
+            max-width: 700px;
+            margin: 0 auto;
+        }
+        /* Services Section */
+        
+        .services {
+            background: rgba(255, 255, 255, 0.9);
+            backdrop-filter: blur(20px);
+        }
+        
+        .service-tabs {
+            display: flex;
+            justify-content: center;
+            gap: 12px;
+            margin-bottom: 60px;
+            flex-wrap: wrap;
+        }
+        
+        .tab-btn {
+            background: rgba(255, 255, 255, 0.8);
+            border: 1px solid var(--gray-200);
+            color: var(--gray-600);
+            padding: 12px 24px;
+            border-radius: 50px;
+            font-weight: 500;
+            cursor: pointer;
+            transition: all 0.3s ease;
+        }
+        
+        .tab-btn.active,
+        .tab-btn:hover {
+            background: linear-gradient(135deg, var(--primary) 0%, var(--primary-light) 100%);
+            color: white;
+            border-color: var(--primary);
+            transform: translateY(-2px);
+            box-shadow: 0 8px 25px rgba(99, 102, 241, 0.3);
+        }
+        
+        .services-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(380px, 1fr));
+            gap: 32px;
+        }
+        
+        .service-card {
+            background: rgba(255, 255, 255, 0.95);
+            backdrop-filter: blur(20px);
+            border: 1px solid rgba(255, 255, 255, 0.3);
+            border-radius: 24px;
+            overflow: hidden;
+            transition: all 0.4s ease;
+            cursor: pointer;
+            position: relative;
+        }
+        
+        .service-card::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            height: 4px;
+            background: linear-gradient(135deg, var(--primary) 0%, var(--accent) 100%);
+            transform: scaleX(0);
+            transition: transform 0.3s ease;
+        }
+        
+        .service-card:hover::before {
+            transform: scaleX(1);
+        }
+        
+        .service-card:hover {
+            transform: translateY(-8px);
+            box-shadow: 0 25px 60px rgba(0, 0, 0, 0.15);
+            border-color: rgba(99, 102, 241, 0.3);
+        }
+        
+        .service-image {
+            height: 240px;
+            background: linear-gradient(135deg, var(--primary) 0%, var(--primary-light) 100%);
+            position: relative;
+            overflow: hidden;
+        }
+        
+        .service-image img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            transition: transform 0.5s ease;
+        }
+        
+        .service-card:hover .service-image img {
+            transform: scale(1.1);
+        }
+        
+        .service-icon {
+            position: absolute;
+            top: 20px;
+            right: 20px;
+            width: 60px;
+            height: 60px;
+            background: rgba(255, 255, 255, 0.2);
+            backdrop-filter: blur(20px);
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: white;
+            font-size: 24px;
+        }
+        
+        .service-content {
+            padding: 32px;
+        }
+        
+        .service-content h3 {
+            font-size: 24px;
+            font-weight: 700;
+            color: var(--gray-900);
+            margin-bottom: 16px;
+        }
+        
+        .service-content p {
+            color: var(--gray-600);
+            margin-bottom: 24px;
+            line-height: 1.7;
+        }
+        
+        .service-features {
+            list-style: none;
+            margin-bottom: 24px;
+        }
+        
+        .service-features li {
+            display: flex;
+            align-items: center;
+            gap: 8px;
+            color: var(--gray-600);
+            margin-bottom: 8px;
+            font-size: 14px;
+        }
+        
+        .service-features i {
+            color: var(--success);
+            width: 16px;
+        }
+        
+        .service-btn {
+            background: linear-gradient(135deg, var(--primary) 0%, var(--primary-light) 100%);
+            color: white;
+            padding: 12px 24px;
+            border-radius: 50px;
+            text-decoration: none;
+            font-weight: 600;
+            font-size: 14px;
+            transition: all 0.3s ease;
+            display: inline-block;
+            border: none;
+            cursor: pointer;
+        }
+        
+        .service-btn:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 8px 25px rgba(99, 102, 241, 0.4);
+        }
+        /* Process Section */
+        
+        .process {
+            background: linear-gradient(135deg, var(--gray-900) 0%, var(--gray-800) 100%);
+            color: white;
+        }
+        
+        .process .section-title {
+            color: white;
+        }
+        
+        .process-steps {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 40px;
+            margin-top: 60px;
+        }
+        
+        .process-step {
+            text-align: center;
+            position: relative;
+        }
+        
+        .process-step::after {
+            content: '';
+            position: absolute;
+            top: 40px;
+            right: -20px;
+            width: 40px;
+            height: 2px;
+            background: linear-gradient(90deg, var(--accent) 0%, transparent 100%);
+        }
+        
+        .process-step:last-child::after {
+            display: none;
+        }
+        
+        .step-number {
+            width: 80px;
+            height: 80px;
+            background: linear-gradient(135deg, var(--accent) 0%, var(--accent-light) 100%);
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            margin: 0 auto 24px;
+            font-size: 32px;
+            font-weight: 800;
+            color: white;
+            box-shadow: 0 15px 40px rgba(245, 158, 11, 0.4);
+        }
+        
+        .process-step h3 {
+            font-size: 24px;
+            font-weight: 700;
+            margin-bottom: 16px;
+        }
+        
+        .process-step p {
+            color: rgba(255, 255, 255, 0.8);
+        }
+        /* Features Section */
+        
+        .features {
+            background: rgba(255, 255, 255, 0.95);
+            backdrop-filter: blur(20px);
+        }
+        
+        .features-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+            gap: 40px;
+        }
+        
+        .feature-card {
+            background: rgba(255, 255, 255, 0.9);
+            backdrop-filter: blur(20px);
+            border: 1px solid rgba(255, 255, 255, 0.3);
+            border-radius: 24px;
+            padding: 40px 32px;
+            text-align: center;
+            transition: all 0.3s ease;
+            position: relative;
+            overflow: hidden;
+        }
+        
+        .feature-card::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            height: 100%;
+            background: linear-gradient(135deg, var(--primary) 0%, var(--accent) 100%);
+            opacity: 0;
+            transition: opacity 0.3s ease;
+            z-index: 1;
+        }
+        
+        .feature-card:hover::before {
+            opacity: 0.05;
+        }
+        
+        .feature-card:hover {
+            transform: translateY(-8px);
+            box-shadow: 0 25px 60px rgba(0, 0, 0, 0.15);
+        }
+        
+        .feature-icon {
+            width: 80px;
+            height: 80px;
+            background: linear-gradient(135deg, var(--primary) 0%, var(--primary-light) 100%);
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            margin: 0 auto 24px;
+            font-size: 32px;
+            color: white;
+            position: relative;
+            z-index: 2;
+        }
+        
+        .feature-card h3 {
+            font-size: 22px;
+            font-weight: 700;
+            color: var(--gray-900);
+            margin-bottom: 16px;
+            position: relative;
+            z-index: 2;
+        }
+        
+        .feature-card p {
+            color: var(--gray-600);
+            position: relative;
+            z-index: 2;
+        }
+        /* Testimonials Section */
+        
+        .testimonials {
+            background: linear-gradient(135deg, var(--primary) 0%, var(--primary-light) 100%);
+            color: white;
+        }
+        
+        .testimonials .section-title {
+            color: white;
+        }
+        
+        .testimonials-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(350px, 1fr));
+            gap: 32px;
+        }
+        
+        .testimonial-card {
+            background: rgba(255, 255, 255, 0.1);
+            backdrop-filter: blur(20px);
+            border: 1px solid rgba(255, 255, 255, 0.2);
+            border-radius: 24px;
+            padding: 32px;
+            transition: all 0.3s ease;
+        }
+        
+        .testimonial-card:hover {
+            transform: translateY(-5px);
+            background: rgba(255, 255, 255, 0.15);
+        }
+        
+        .testimonial-content {
+            font-size: 18px;
+            font-style: italic;
+            margin-bottom: 24px;
+            line-height: 1.7;
+        }
+        
+        .testimonial-author {
+            display: flex;
+            align-items: center;
+            gap: 16px;
+        }
+        
+        .author-avatar {
+            width: 60px;
+            height: 60px;
+            border-radius: 50%;
+            border: 3px solid rgba(255, 255, 255, 0.3);
+        }
+        
+        .author-info h4 {
+            font-weight: 600;
+            margin-bottom: 4px;
+        }
+        
+        .author-info p {
+            color: rgba(255, 255, 255, 0.8);
+            font-size: 14px;
+        }
+        
+        .rating {
+            display: flex;
+            gap: 4px;
+            margin-bottom: 16px;
+        }
+        
+        .rating i {
+            color: var(--accent);
+        }
+        /* Contact Section */
+        
+        .contact {
+            background: rgba(255, 255, 255, 0.95);
+            backdrop-filter: blur(20px);
+        }
+        
+        .contact-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 80px;
+            align-items: stretch;
+            /* This makes both cards the same height */
+        }
+        
+        .contact-info {
+            background: linear-gradient(135deg, var(--gray-900) 0%, var(--gray-800) 100%);
+            border-radius: 24px;
+            padding: 48px;
+            color: white;
+            position: relative;
+            overflow: hidden;
+            display: flex;
+            flex-direction: column;
+            justify-content: space-between;
+            /* Distribute content evenly */
+        }
+        
+        .contact-info::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            right: 0;
+            width: 200px;
+            height: 200px;
+            background: linear-gradient(135deg, var(--accent) 0%, var(--accent-light) 100%);
+            border-radius: 50%;
+            opacity: 0.1;
+            transform: translate(50%, -50%);
+        }
+        
+        .contact-info h3 {
+            font-size: 32px;
+            font-weight: 800;
+            margin-bottom: 32px;
+            position: relative;
+            z-index: 2;
+        }
+        
+        .contact-item {
+            display: flex;
+            align-items: center;
+            gap: 16px;
+            margin-bottom: 20px;
+            /* Reduced from 24px */
+            position: relative;
+            z-index: 2;
+        }
+        
+        .contact-item h4 {
+            font-weight: 600;
+            margin-bottom: 4px;
+            color: white;
+        }
+        
+        .contact-item p {
+            margin: 0;
+            color: rgba(255, 255, 255, 0.8);
+        }
+        
+        .contact-item a {
+            color: rgba(255, 255, 255, 0.9);
+            text-decoration: none;
+        }
+        
+        .contact-item a:hover {
+            color: var(--accent-light);
+        }
+        
+        .contact-icon {
+            width: 50px;
+            height: 50px;
+            background: linear-gradient(135deg, var(--accent) 0%, var(--accent-light) 100%);
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: white;
+            font-size: 18px;
+            flex-shrink: 0;
+        }
+        
+        .contact-form {
+            background: rgba(255, 255, 255, 0.9);
+            backdrop-filter: blur(20px);
+            border: 1px solid rgba(255, 255, 255, 0.3);
+            border-radius: 24px;
+            padding: 48px;
+            display: flex;
+            flex-direction: column;
+            justify-content: space-between;
+            /* Distribute content evenly */
+        }
+        
+        .form-group {
+            margin-bottom: 20px;
+            /* Reduced from 24px */
+        }
+        
+        .form-group:last-of-type {
+            margin-bottom: 12px;
+            /* Less space before button */
+        }
+        
+        .form-group label {
+            display: block;
+            font-weight: 600;
+            color: var(--gray-700);
+            margin-bottom: 8px;
+        }
+        
+        .form-group input,
+        .form-group select,
+        .form-group textarea {
+            width: 100%;
+            padding: 16px 20px;
+            border: 2px solid var(--gray-200);
+            border-radius: 12px;
+            font-size: 16px;
+            font-family: inherit;
+            transition: all 0.3s ease;
+            background: rgba(255, 255, 255, 0.9);
+        }
+        
+        .form-group input:focus,
+        .form-group select:focus,
+        .form-group textarea:focus {
+            outline: none;
+            border-color: var(--primary);
+            box-shadow: 0 0 0 4px rgba(99, 102, 241, 0.1);
+            transform: translateY(-2px);
+        }
+        
+        .form-group textarea {
+            min-height: 120px;
+            resize: vertical;
+        }
+        /* Footer */
+        
+        .footer {
+            background: linear-gradient(135deg, var(--gray-900) 0%, var(--dark) 100%);
+            color: white;
+            padding: 80px 0 32px;
+            position: relative;
+            overflow: hidden;
+        }
+        
+        .footer::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            height: 1px;
+            background: linear-gradient(90deg, transparent 0%, var(--accent) 50%, transparent 100%);
+        }
+        
+        .footer-grid {
+            display: grid;
+            grid-template-columns: 2fr 1fr 1fr 1fr;
+            gap: 60px;
+            margin-bottom: 48px;
+        }
+        
+        .footer-brand h3 {
+            font-size: 28px;
+            font-weight: 800;
+            margin-bottom: 16px;
+            display: flex;
+            align-items: center;
+            gap: 12px;
+        }
+        
+        .footer-brand i {
+            color: var(--accent);
+            font-size: 32px;
+        }
+        
+        .footer-brand p {
+            color: rgba(255, 255, 255, 0.8);
+            margin-bottom: 24px;
+            line-height: 1.7;
+        }
+        
+        .footer-section h4 {
+            font-size: 18px;
+            font-weight: 700;
+            margin-bottom: 20px;
+            color: white;
+        }
+        
+        .footer-section a {
+            display: block;
+            color: rgba(255, 255, 255, 0.7);
+            text-decoration: none;
+            margin-bottom: 12px;
+            transition: all 0.3s ease;
+        }
+        
+        .footer-section a:hover {
+            color: var(--accent);
+            transform: translateX(5px);
+        }
+        
+        .footer-bottom {
+            border-top: 1px solid rgba(255, 255, 255, 0.1);
+            padding-top: 32px;
+            text-align: center;
+            color: rgba(255, 255, 255, 0.6);
+        }
+        
+        .footer-brand .social-links {
+            display: flex;
+            gap: 16px;
+        }
+        
+        .footer-brand .social-links a {
+            width: 36px;
+            height: 36px;
+            background: rgba(255, 255, 255, 0.1);
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: white;
+            text-decoration: none;
+            transition: all 0.3s ease;
+            border: 1px solid rgba(255, 255, 255, 0.2);
+        }
+        
+        .footer-brand .social-links a:hover {
+            background: var(--accent);
+            transform: translateY(-2px) scale(1.1);
+            box-shadow: 0 8px 25px rgba(245, 158, 11, 0.4);
+        }
+        /* Floating Action Buttons */
+        
+        .floating-actions {
+            position: fixed;
+            bottom: 32px;
+            right: 32px;
+            display: flex;
+            flex-direction: column;
+            gap: 16px;
+            z-index: 1000;
+        }
+        
+        .fab {
+            width: 16px;
+            height: 16px;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 24px;
+            color: white;
+            text-decoration: none;
+            transition: all 0.3s ease;
+            box-shadow: 0 8px 25px rgba(0, 0, 0, 0.2);
+        }
+        
+        .fab-whatsapp {
+            background: linear-gradient(135deg, #25d366 0%, #128c7e 100%);
+        }
+        
+        .fab-scroll {
+            background: linear-gradient(135deg, var(--primary) 0%, var(--primary-light) 100%);
+            opacity: 0;
+            pointer-events: none;
+        }
+        
+        .fab-scroll.visible {
+            opacity: 1;
+            pointer-events: all;
+        }
+        
+        .fab:hover {
+            transform: translateY(-3px) scale(1.1);
+            box-shadow: 0 15px 40px rgba(0, 0, 0, 0.3);
+        }
+        /* Modal */
+        
+        .modal {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: rgba(0, 0, 0, 0.8);
+            backdrop-filter: blur(10px);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            z-index: 2000;
+            opacity: 0;
+            pointer-events: none;
+            transition: all 0.3s ease;
+        }
+        
+        .modal.active {
+            opacity: 1;
+            pointer-events: all;
+        }
+        
+        .modal-content {
+            background: rgba(255, 255, 255, 0.95);
+            backdrop-filter: blur(20px);
+            border: 1px solid rgba(255, 255, 255, 0.3);
+            border-radius: 24px;
+            padding: 48px;
+            max-width: 500px;
+            width: 90%;
+            max-height: 90vh;
+            overflow-y: auto;
+            transform: translateY(20px) scale(0.9);
+            transition: all 0.3s ease;
+        }
+        
+        .modal.active .modal-content {
+            transform: translateY(0) scale(1);
+        }
+        
+        .modal-header {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            margin-bottom: 32px;
+        }
+        
+        .modal-header h2 {
+            font-size: 28px;
+            font-weight: 800;
+            color: var(--gray-900);
+        }
+        
+        .close-btn {
+            width: 40px;
+            height: 40px;
+            border-radius: 50%;
+            background: var(--gray-100);
+            border: none;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            cursor: pointer;
+            font-size: 20px;
+            color: var(--gray-600);
+            transition: all 0.3s ease;
+        }
+        
+        .close-btn:hover {
+            background: var(--gray-200);
+            color: var(--gray-900);
+        }
+        /* Animation Keyframes */
+        
+        @keyframes fadeInUp {
+            from {
+                opacity: 0;
+                transform: translateY(30px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+        
+        @keyframes fadeIn {
+            from {
+                opacity: 0;
+            }
+            to {
+                opacity: 1;
+            }
+        }
+        
+        @keyframes slideInLeft {
+            from {
+                opacity: 0;
+                transform: translateX(-50px);
+            }
+            to {
+                opacity: 1;
+                transform: translateX(0);
+            }
+        }
+        
+        @keyframes slideInRight {
+            from {
+                opacity: 0;
+                transform: translateX(50px);
+            }
+            to {
+                opacity: 1;
+                transform: translateX(0);
+            }
+        }
+        /* Scroll Animations */
+        
+        .scroll-reveal {
+            opacity: 0;
+            transform: translateY(50px);
+            transition: all 0.8s ease;
+        }
+        
+        .scroll-reveal.revealed {
+            opacity: 1;
+            transform: translateY(0);
+        }
+        /* Responsive Design */
+        
+        @media (max-width: 1200px) {
+            .hero h1 {
+                font-size: 56px;
+            }
+            .section-title {
+                font-size: 44px;
+            }
+            .contact-grid {
+                gap: 40px;
+            }
+        }
+        
+        @media (max-width: 968px) {
+            .nav-menu {
+                position: fixed;
+                top: 100%;
+                left: 0;
+                width: 100%;
+                background: rgba(255, 255, 255, 0.95);
+                backdrop-filter: blur(20px);
+                border-top: 1px solid rgba(255, 255, 255, 0.2);
+                flex-direction: column;
+                padding: 32px 24px;
+                gap: 24px;
+                transform: translateY(-100%);
+                transition: all 0.3s ease;
+                opacity: 0;
+                pointer-events: none;
+            }
+            .nav-menu.active {
+                transform: translateY(0);
+                opacity: 1;
+                pointer-events: all;
+            }
+            .nav-menu .nav-link {
+                color: var(--gray-800);
+                font-size: 18px;
+                padding: 12px 0;
+            }
+            .mobile-menu {
+                display: block;
+            }
+            .hero h1 {
+                font-size: 44px;
+            }
+            .hero p {
+                font-size: 18px;
+            }
+            .hero-buttons {
+                flex-direction: column;
+                gap: 16px;
+            }
+            .btn-primary,
+            .btn-secondary {
+                width: 100%;
+                text-align: center;
+            }
+            .section {
+                padding: 80px 0;
+            }
+            .section-title {
+                font-size: 36px;
+            }
+            .contact-grid {
+                grid-template-columns: 1fr;
+                gap: 40px;
+            }
+            .footer-grid {
+                grid-template-columns: 1fr 1fr;
+                gap: 40px;
+            }
+            .floating-card {
+                display: none;
+            }
+        }
+        
+        @media (max-width: 640px) {
+            .container {
+                padding: 0 16px;
+            }
+            .top-header .container {
+                flex-direction: column;
+                gap: 16px;
+            }
+            /*.contact-info {
+                flex-direction: column;
+                gap: 16px;
+                text-align: center;
+            }*/
+            .header-contact-info {
+                flex-direction: column;
+                gap: 16px;
+                text-align: center;
+            }
+            .hero h1 {
+                font-size: 32px;
+            }
+            .hero p {
+                font-size: 16px;
+            }
+            .section-title {
+                font-size: 28px;
+            }
+            .service-tabs {
+                gap: 8px;
+                overflow-x: auto;
+                padding-bottom: 8px;
+                justify-content: flex-start;
+            }
+            .tab-btn {
+                white-space: nowrap;
+                flex-shrink: 0;
+            }
+            .services-grid {
+                grid-template-columns: 1fr;
+            }
+            .process-steps {
+                grid-template-columns: 1fr;
+            }
+            .process-step::after {
+                display: none;
+            }
+            .footer-grid {
+                grid-template-columns: 1fr;
+                gap: 32px;
+                text-align: center;
+            }
+            .floating-actions {
+                bottom: 20px;
+                right: 20px;
+            }
+            .modal-content {
+                padding: 32px 24px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+    <!-- Animated Background -->
+    <div class="animated-bg"></div>
+
+    <!-- Floating Particles -->
+    <div class="particles"></div>
+
+    <!-- Top Header -->
+    <div class="top-header">
+        <div class="container">
+            <div class="header-contact-info">
+                <a href="tel:+254758256440">
+                    <i class="fas fa-phone"></i> +254 758 256440
+                </a>
+                <a href="mailto:info@zurihub.co.ke">
+                    <i class="fas fa-envelope"></i> info@zurihub.co.ke
+                </a>
+            </div>
+            <div class="social-links">
+                <a href="#" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+                <a href="#" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+                <a href="#" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+                <a href="https://wa.me/254758256440" aria-label="WhatsApp"><i class="fab fa-whatsapp"></i></a>
+            </div>
+        </div>
+    </div>
+
+    <!-- Main Header -->
+    <header class="main-header" id="header">
+        <div class="header-container">
+            <a href="#home" class="logo">
+                <i class="fas fa-sparkles"></i>
+                <span>Zurihub</span>
+            </a>
+
+            <nav class="nav-menu" id="nav-menu">
+                <a href="#home" class="nav-link active">Home</a>
+                <a href="/about-us" class="nav-link active">About Us</a>
+                <a href="#services" class="nav-link">Services</a>
+                <a href="#process" class="nav-link">Process</a>
+                <a href="#features" class="nav-link">Features</a>
+                <a href="#testimonials" class="nav-link">Reviews</a>
+                <a href="#contact" class="nav-link">Contact</a>
+            </nav>
+
+            <button class="cta-btn" id="book-now-btn">Book Now</button>
+            <button class="mobile-menu" id="mobile-menu">
+                <i class="fas fa-bars"></i>
+            </button>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero" id="home">
+        <div class="hero-content">
+            <div class="hero-badge">
+                <i class="fas fa-award"></i> #1 Rated Cleaning Service in Nairobi
+            </div>
+            <h1>Transform Your Space Into Perfection</h1>
+            <p>Experience the future of cleaning with our premium, eco-friendly services that deliver spotless results every time.</p>
+            <div class="hero-buttons">
+                <a href="#services" class="btn-primary">Explore Services</a>
+                <button class="btn-secondary" id="hero-book-btn">Book Now</button>
+            </div>
+        </div>
+
+        <!-- Floating Cards -->
+        <div class="floating-card floating-card-1">
+            <i class="fas fa-star" style="color: var(--accent); font-size: 24px; margin-bottom: 8px;"></i>
+            <div style="font-weight: 600; color: white;">5-Star Rating</div>
+            <div style="font-size: 14px; color: rgba(255,255,255,0.8);">200+ Reviews</div>
+        </div>
+
+        <div class="floating-card floating-card-2">
+            <i class="fas fa-clock" style="color: var(--accent); font-size: 24px; margin-bottom: 8px;"></i>
+            <div style="font-weight: 600; color: white;">Same Day</div>
+            <div style="font-size: 14px; color: rgba(255,255,255,0.8);">Service Available</div>
+        </div>
+
+        <div class="floating-card floating-card-3">
+            <i class="fas fa-medal" style="color: var(--accent); font-size: 24px; margin-bottom: 8px;"></i>
+            <div style="font-weight: 600; color: white;">100% Guarantee</div>
+            <div style="font-size: 14px; color: rgba(255,255,255,0.8);">Satisfaction Assured</div>
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section class="section services" id="services">
+        <div class="container">
+            <div class="section-header scroll-reveal">
+                <div class="section-badge">Our Services</div>
+                <h2 class="section-title">Premium Cleaning Solutions</h2>
+                <p class="section-subtitle">From residential deep cleans to commercial maintenance, we deliver exceptional results with cutting-edge techniques and eco-friendly products.</p>
+            </div>
+
+            <div class="service-tabs scroll-reveal">
+                <button class="tab-btn active" data-category="all">All Services</button>
+                <button class="tab-btn" data-category="residential">Residential</button>
+                <button class="tab-btn" data-category="commercial">Commercial</button>
+                <button class="tab-btn" data-category="specialized">Specialized</button>
+            </div>
+
+            <div class="services-grid">
+                <div class="service-card scroll-reveal" data-category="residential">
+                    <div class="service-image">
+                        <img src="https://images.unsplash.com/photo-1600566752355-35792bedcfea?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" alt="Residential Cleaning">
+                        <div class="service-icon">
+                            <i class="fas fa-home"></i>
+                        </div>
+                    </div>
+                    <div class="service-content">
+                        <h3>Residential Cleaning</h3>
+                        <p>Complete home cleaning that transforms your living space into a pristine sanctuary.</p>
+                        <ul class="service-features">
+                            <li><i class="fas fa-check"></i> Deep kitchen & bathroom cleaning</li>
+                            <li><i class="fas fa-check"></i> Dusting & vacuuming all areas</li>
+                            <li><i class="fas fa-check"></i> Floor mopping & sanitization</li>
+                        </ul>
+                        <button class="service-btn book-service" data-service="Residential Cleaning">Book Service</button>
+                    </div>
+                </div>
+
+                <div class="service-card scroll-reveal" data-category="commercial">
+                    <div class="service-image">
+                        <img src="https://images.unsplash.com/photo-1524758631624-e2822e304c36?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" alt="Office Cleaning">
+                        <div class="service-icon">
+                            <i class="fas fa-building"></i>
+                        </div>
+                    </div>
+                    <div class="service-content">
+                        <h3>Office Cleaning</h3>
+                        <p>Professional workspace cleaning that boosts productivity and creates lasting impressions.</p>
+                        <ul class="service-features">
+                            <li><i class="fas fa-check"></i> Desk & workstation sanitization</li>
+                            <li><i class="fas fa-check"></i> Conference room deep clean</li>
+                            <li><i class="fas fa-check"></i> Reception area maintenance</li>
+                        </ul>
+                        <button class="service-btn book-service" data-service="Office Cleaning">Book Service</button>
+                    </div>
+                </div>
+
+                <div class="service-card scroll-reveal" data-category="specialized">
+                    <div class="service-image">
+                        <img src="https://images.unsplash.com/photo-1581578731548-c64695cc6952?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" alt="Deep Cleaning">
+                        <div class="service-icon">
+                            <i class="fas fa-magic"></i>
+                        </div>
+                    </div>
+                    <div class="service-content">
+                        <h3>Deep Cleaning</h3>
+                        <p>Intensive cleaning that reaches every corner and hidden space for ultimate freshness.</p>
+                        <ul class="service-features">
+                            <li><i class="fas fa-check"></i> Behind appliance cleaning</li>
+                            <li><i class="fas fa-check"></i> Detailed window & sill work</li>
+                            <li><i class="fas fa-check"></i> Grout & tile restoration</li>
+                        </ul>
+                        <button class="service-btn book-service" data-service="Deep Cleaning">Book Service</button>
+                    </div>
+                </div>
+
+                <div class="service-card scroll-reveal" data-category="specialized">
+                    <div class="service-image">
+                        <img src="https://images.unsplash.com/photo-1618221195710-dd6b41faaea6?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" alt="Carpet Cleaning">
+                        <div class="service-icon">
+                            <i class="fas fa-couch"></i>
+                        </div>
+                    </div>
+                    <div class="service-content">
+                        <h3>Carpet & Upholstery</h3>
+                        <p>Advanced steam cleaning that removes deep stains and allergens from fabrics.</p>
+                        <ul class="service-features">
+                            <li><i class="fas fa-check"></i> Hot water extraction method</li>
+                            <li><i class="fas fa-check"></i> Stain & odor removal</li>
+                            <li><i class="fas fa-check"></i> Fabric protection treatment</li>
+                        </ul>
+                        <button class="service-btn book-service" data-service="Carpet & Upholstery Cleaning">Book Service</button>
+                    </div>
+                </div>
+
+                <div class="service-card scroll-reveal" data-category="residential">
+                    <div class="service-image">
+                        <img src="https://images.unsplash.com/photo-1560518883-ce09059eeffa?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" alt="Move-In/Out Cleaning">
+                        <div class="service-icon">
+                            <i class="fas fa-truck-moving"></i>
+                        </div>
+                    </div>
+                    <div class="service-content">
+                        <h3>Move-In/Out Cleaning</h3>
+                        <p>Comprehensive cleaning for seamless transitions to your new home or perfect handover.</p>
+                        <ul class="service-features">
+                            <li><i class="fas fa-check"></i> Cabinet interior cleaning</li>
+                            <li><i class="fas fa-check"></i> Appliance deep clean</li>
+                            <li><i class="fas fa-check"></i> Final inspection included</li>
+                        </ul>
+                        <button class="service-btn book-service" data-service="Move-In/Move-Out Cleaning">Book Service</button>
+                    </div>
+                </div>
+
+                <div class="service-card scroll-reveal" data-category="commercial">
+                    <div class="service-image">
+                        <img src="https://images.unsplash.com/photo-1600585154340-be6161a56a0c?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" alt="Post-Construction">
+                        <div class="service-icon">
+                            <i class="fas fa-hard-hat"></i>
+                        </div>
+                    </div>
+                    <div class="service-content">
+                        <h3>Post-Construction</h3>
+                        <p>Specialized cleanup that transforms construction sites into move-in ready spaces.</p>
+                        <ul class="service-features">
+                            <li><i class="fas fa-check"></i> Debris & dust removal</li>
+                            <li><i class="fas fa-check"></i> Paint & adhesive cleanup</li>
+                            <li><i class="fas fa-check"></i> Final polish & detailing</li>
+                        </ul>
+                        <button class="service-btn book-service" data-service="Post-Construction Cleaning">Book Service</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Process Section -->
+    <section class="section process" id="process">
+        <div class="container">
+            <div class="section-header scroll-reveal">
+                <div class="section-badge">How It Works</div>
+                <h2 class="section-title">Simple. Fast. Perfect.</h2>
+                <p class="section-subtitle">Our streamlined process ensures you get premium cleaning service with zero hassle.</p>
+            </div>
+
+            <div class="process-steps">
+                <div class="process-step scroll-reveal">
+                    <div class="step-number">1</div>
+                    <h3>Choose Your Service</h3>
+                    <p>Select from our range of premium cleaning services tailored to your specific needs and schedule.</p>
+                </div>
+
+                <div class="process-step scroll-reveal">
+                    <div class="step-number">2</div>
+                    <h3>Instant Booking</h3>
+                    <p>Book instantly through WhatsApp or our contact form. Get confirmed scheduling within minutes.</p>
+                </div>
+
+                <div class="process-step scroll-reveal">
+                    <div class="step-number">3</div>
+                    <h3>Expert Team Arrives</h3>
+                    <p>Our fully-equipped, insured professionals arrive on time with all premium cleaning supplies.</p>
+                </div>
+
+                <div class="process-step scroll-reveal">
+                    <div class="step-number">4</div>
+                    <h3>Spotless Results</h3>
+                    <p>Enjoy your transformed space with our 100% satisfaction guarantee and quality assurance.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Features Section -->
+    <section class="section features" id="features">
+        <div class="container">
+            <div class="section-header scroll-reveal">
+                <div class="section-badge">Why Choose Us</div>
+                <h2 class="section-title">Premium Quality, Unmatched Service</h2>
+                <p class="section-subtitle">We set the standard for excellence in cleaning services with our commitment to quality, reliability, and customer satisfaction.</p>
+            </div>
+
+            <div class="features-grid">
+                <div class="feature-card scroll-reveal">
+                    <div class="feature-icon">
+                        <i class="fas fa-clock"></i>
+                    </div>
+                    <h3>Flexible Scheduling</h3>
+                    <p>Book appointments at your convenience with our flexible scheduling options and timely, reliable service delivery.</p>
+                </div>
+
+                <div class="feature-card scroll-reveal">
+                    <div class="feature-icon">
+                        <i class="fas fa-leaf"></i>
+                    </div>
+                    <h3>Eco-Friendly Products</h3>
+                    <p>Advanced green cleaning solutions that are safe for your family, pets, and the environment.</p>
+                </div>
+
+                <div class="feature-card scroll-reveal">
+                    <div class="feature-icon">
+                        <i class="fas fa-clock"></i>
+                    </div>
+                    <h3>Flexible Scheduling</h3>
+                    <p>7-day availability with morning, afternoon, and evening slots to fit your busy lifestyle.</p>
+                </div>
+
+                <div class="feature-card scroll-reveal">
+                    <div class="feature-icon">
+                        <i class="fas fa-medal"></i>
+                    </div>
+                    <h3>Quality Guarantee</h3>
+                    <p>100% satisfaction guarantee with free re-cleaning if you're not completely happy with our service.</p>
+                </div>
+
+                <div class="feature-card scroll-reveal">
+                    <div class="feature-icon">
+                        <i class="fas fa-headset"></i>
+                    </div>
+                    <h3>24/7 Support</h3>
+                    <p>Round-the-clock customer support for booking, questions, and any concerns you may have.</p>
+                </div>
+
+                <div class="feature-card scroll-reveal">
+                    <div class="feature-icon">
+                        <i class="fas fa-tags"></i>
+                    </div>
+                    <h3>Transparent Pricing</h3>
+                    <p>Clear, upfront pricing with no hidden fees or surprise charges. What you see is what you pay.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials Section -->
+    <section class="section testimonials" id="testimonials">
+        <div class="container">
+            <div class="section-header scroll-reveal">
+                <div class="section-badge">Client Reviews</div>
+                <h2 class="section-title">What Our Clients Say</h2>
+                <p class="section-subtitle">Join hundreds of satisfied customers who trust us with their cleaning needs.</p>
+            </div>
+
+            <div class="testimonials-grid">
+                <div class="testimonial-card scroll-reveal">
+                    <div class="rating">
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                    </div>
+                    <div class="testimonial-content">
+                        "Absolutely incredible service. My home has never looked this pristine. The team was professional, efficient, and used amazing eco-friendly products. Worth every penny!"
+                    </div>
+                    <div class="testimonial-author">
+                        <img src="https://cdn.pixabay.com/photo/2023/02/18/11/00/icon-7797704_640.png" alt="Sarah W" class="author-avatar">
+                        <div class="author-info">
+                            <h4>Sarah W</h4>
+                            <p>Karen, Nairobi</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="testimonial-card scroll-reveal">
+                    <div class="rating">
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                    </div>
+                    <div class="testimonial-content">
+                        "They Do amazing work. The team works around our schedule perfectly and the results are consistently outstanding. Highly recommend for any business."
+                    </div>
+                    <div class="testimonial-author">
+                        <img src="https://cdn.pixabay.com/photo/2023/02/18/11/00/icon-7797704_640.png" alt="Michael N" class="author-avatar">
+                        <div class="author-info">
+                            <h4>Michael N</h4>
+                            <p>Westlands, Nairobi</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="testimonial-card scroll-reveal">
+                    <div class="rating">
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                    </div>
+                    <div class="testimonial-content">
+                        "The deep cleaning service exceeded all expectations. They transformed my apartment completely and I got my full deposit back. Professional, thorough, and reliable!"
+                    </div>
+                    <div class="testimonial-author">
+                        <img src="https://cdn.pixabay.com/photo/2023/02/18/11/00/icon-7797704_640.png" alt="Grace Mwangi" class="author-avatar">
+                        <div class="author-info">
+                            <h4>Grace Mwangi</h4>
+                            <p>Kilimani, Nairobi</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+
+    <!-- Contact Section -->
+    <section class="section contact" id="contact">
+        <div class="container">
+            <div class="section-header scroll-reveal">
+                <div class="section-badge">Get In Touch</div>
+                <h2 class="section-title">Ready to Transform Your Space?</h2>
+                <p class="section-subtitle">Contact us today for a free estimate and experience the difference premium cleaning makes.</p>
+            </div>
+
+            <div class="contact-grid">
+                <div class="contact-info scroll-reveal">
+                    <h3>Let's Start Your Cleaning Journey</h3>
+
+                    <div class="contact-item">
+                        <div class="contact-icon">
+                            <i class="fas fa-phone"></i>
+                        </div>
+                        <div>
+                            <h4>Call Us</h4>
+                            <p><a href="tel:+254758256440">+254 758 256440</a></p>
+                        </div>
+                    </div>
+
+                    <div class="contact-item">
+                        <div class="contact-icon">
+                            <i class="fas fa-envelope"></i>
+                        </div>
+                        <div>
+                            <h4>Email Us</h4>
+                            <p><a href="mailto:info@zurihub.co.ke">info@zurihub.co.ke</a></p>
+                        </div>
+                    </div>
+
+                    <div class="contact-item">
+                        <div class="contact-icon">
+                            <i class="fas fa-map-marker-alt"></i>
+                        </div>
+                        <div>
+                            <h4>Service Area</h4>
+                            <p>Nairobi & Surrounding Areas</p>
+                        </div>
+                    </div>
+
+                    <div class="contact-item">
+                        <div class="contact-icon">
+                            <i class="fas fa-clock"></i>
+                        </div>
+                        <div>
+                            <h4>Available</h4>
+                            <p>24/7 Customer Support</p>
+                        </div>
+                    </div>
+
+                    <div style="margin-top: 32px;">
+                        <h4 style="margin-bottom: 16px;">Follow Us</h4>
+                        <div class="social-links">
+                            <a href="#" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+                            <a href="#" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+                            <a href="#" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+                            <a href="https://wa.me/254758256440" aria-label="WhatsApp"><i class="fab fa-whatsapp"></i></a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="contact-form scroll-reveal">
+                    <h3 style="font-size: 24px; font-weight: 700; margin-bottom: 32px; color: var(--gray-900);">Get Your Free Quote</h3>
+                    <form id="contact-form">
+                        <div class="form-group">
+                            <label for="name">Full Name</label>
+                            <input type="text" id="name" name="name" required>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="email">Email Address</label>
+                            <input type="email" id="email" name="email" required>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="phone">Phone Number</label>
+                            <input type="tel" id="phone" name="phone" required>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="service">Service Needed</label>
+                            <select id="service" name="service" required>
+                                <option value="">Select a service</option>
+                                <option value="Residential Cleaning">Residential Cleaning</option>
+                                <option value="Office Cleaning">Office Cleaning</option>
+                                <option value="Deep Cleaning">Deep Cleaning</option>
+                                <option value="Carpet & Upholstery Cleaning">Carpet & Upholstery</option>
+                                <option value="Move-In/Move-Out Cleaning">Move-In/Move-Out</option>
+                                <option value="Post-Construction Cleaning">Post-Construction</option>
+                            </select>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="message">Additional Details</label>
+                            <textarea id="message" name="message" placeholder="Tell us about your space, specific requirements, or any questions you have..."></textarea>
+                        </div>
+
+                        <button type="submit" class="btn-primary" style="width: 100%; margin-top: 16px;">
+                            Send Message
+                        </button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-brand">
+                    <h3>
+                        <i class="fas fa-sparkles"></i> Zurihub Cleaning
+                    </h3>
+                    <p>Transforming spaces with premium cleaning services across Nairobi. We're committed to delivering exceptional results that exceed your expectations every time.</p>
+                    <div class="social-links" style="margin-top: 24px;">
+                        <a href="#" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+                        <a href="#" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+                        <a href="https://wa.me/254758256440" aria-label="WhatsApp"><i class="fab fa-whatsapp"></i></a>
+                    </div>
+                </div>
+
+                <div class="footer-section">
+                    <h4>Quick Links</h4>
+                    <a href="#home">Home</a>
+                    <a href="#services">Services</a>
+                    <a href="#process">Process</a>
+                    <a href="#features">Features</a>
+                    <a href="#testimonials">Reviews</a>
+                    <a href="#contact">Contact</a>
+                </div>
+
+                <div class="footer-section">
+                    <h4>Services</h4>
+                    <a href="#services">Residential Cleaning</a>
+                    <a href="#services">Office Cleaning</a>
+                    <a href="#services">Deep Cleaning</a>
+                    <a href="#services">Carpet Cleaning</a>
+                    <a href="#services">Move-In/Out</a>
+                    <a href="#services">Post-Construction</a>
+                </div>
+
+                <div class="footer-section">
+                    <h4>Contact Info</h4>
+                    <a href="tel:+254758256440">+254 758 256440</a>
+                    <a href="mailto:info@zurihub.co.ke">info@zurihub.co.ke</a>
+                    <p style="color: rgba(255,255,255,0.7); margin-top: 12px;">Nairobi, Kenya</p>
+                    <p style="color: rgba(255,255,255,0.7); margin-top: 8px;">Available 24/7</p>
+                </div>
+            </div>
+
+            <div class="footer-bottom">
+                <p>&copy; 2024 Zurihub Cleaning Services. All rights reserved. | Designed with ♥ By <a href="https://zurihub.co.ke/">Zurihub</a>.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Booking Modal -->
+    <div class="modal" id="booking-modal">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h2>Book Your Cleaning Service</h2>
+                <button class="close-btn" id="close-modal">
+                    <i class="fas fa-times"></i>
+                </button>
+            </div>
+
+            <form id="booking-form">
+                <div class="form-group">
+                    <label for="booking-name">Full Name</label>
+                    <input type="text" id="booking-name" name="name" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="booking-phone">Phone Number</label>
+                    <input type="tel" id="booking-phone" name="phone" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="booking-email">Email Address (Optional)</label>
+                    <input type="email" id="booking-email" name="email">
+                </div>
+
+                <div class="form-group">
+                    <label for="booking-service">Service Type</label>
+                    <select id="booking-service" name="service" required>
+                        <option value="">Select a service</option>
+                        <option value="Residential Cleaning">Residential Cleaning</option>
+                        <option value="Office Cleaning">Office Cleaning</option>
+                        <option value="Deep Cleaning">Deep Cleaning</option>
+                        <option value="Carpet & Upholstery Cleaning">Carpet & Upholstery</option>
+                        <option value="Move-In/Move-Out Cleaning">Move-In/Move-Out</option>
+                        <option value="Post-Construction Cleaning">Post-Construction</option>
+                    </select>
+                </div>
+
+                <div class="form-group">
+                    <label for="booking-date">Preferred Date</label>
+                    <input type="date" id="booking-date" name="date" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="booking-notes">Additional Notes</label>
+                    <textarea id="booking-notes" name="notes" placeholder="Special requests, access instructions, areas of focus..."></textarea>
+                </div>
+
+                <button type="submit" class="btn-primary" style="width: 100%; margin-top: 16px;">
+                    Book Now via WhatsApp
+                </button>
+            </form>
+        </div>
+    </div>
+
+    <!-- Floating Action Buttons -->
+    <div class="floating-actions">
+        <a href="#" class="fab fab-scroll" id="scroll-top" aria-label="Back to top">
+            <i class="fas fa-arrow-up"></i>
+        </a>
+        <a href="https://wa.me/254758256440" class="fab fab-whatsapp" aria-label="WhatsApp">
+            <i class="fab fa-whatsapp"></i>
+        </a>
+    </div>
+
+    <script>
+        // Create floating particles
+        function createParticles() {
+            const particlesContainer = document.querySelector('.particles');
+            const particleCount = 50;
+
+            for (let i = 0; i < particleCount; i++) {
+                const particle = document.createElement('div');
+                particle.className = 'particle';
+                particle.style.left = Math.random() * 100 + '%';
+                particle.style.top = Math.random() * 100 + '%';
+                particle.style.animationDelay = Math.random() * 6 + 's';
+                particle.style.animationDuration = (Math.random() * 3 + 3) + 's';
+                particlesContainer.appendChild(particle);
+            }
+        }
+
+        // Initialize particles
+        createParticles();
+
+        // Mobile menu toggle
+        const mobileMenu = document.getElementById('mobile-menu');
+        const navMenu = document.getElementById('nav-menu');
+
+        mobileMenu.addEventListener('click', () => {
+            navMenu.classList.toggle('active');
+            const icon = mobileMenu.querySelector('i');
+            icon.className = navMenu.classList.contains('active') ? 'fas fa-times' : 'fas fa-bars';
+        });
+
+        // Close mobile menu when clicking links
+        document.querySelectorAll('.nav-link').forEach(link => {
+            link.addEventListener('click', () => {
+                navMenu.classList.remove('active');
+                mobileMenu.querySelector('i').className = 'fas fa-bars';
+            });
+        });
+
+        // Header scroll effect
+        const header = document.getElementById('header');
+        let lastScrollY = window.scrollY;
+
+        window.addEventListener('scroll', () => {
+            if (window.scrollY > 100) {
+                header.classList.add('scrolled');
+            } else {
+                header.classList.remove('scrolled');
+            }
+
+            // Show/hide scroll to top button
+            const scrollBtn = document.getElementById('scroll-top');
+            if (window.scrollY > 500) {
+                scrollBtn.classList.add('visible');
+            } else {
+                scrollBtn.classList.remove('visible');
+            }
+
+            lastScrollY = window.scrollY;
+        });
+
+        // Smooth scroll for anchor links
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function(e) {
+                e.preventDefault();
+                const target = document.querySelector(this.getAttribute('href'));
+                if (target) {
+                    target.scrollIntoView({
+                        behavior: 'smooth',
+                        block: 'start'
+                    });
+                }
+            });
+        });
+
+        // Scroll to top button
+        document.getElementById('scroll-top').addEventListener('click', (e) => {
+            e.preventDefault();
+            window.scrollTo({
+                top: 0,
+                behavior: 'smooth'
+            });
+        });
+
+        // Active navigation highlighting
+        const sections = document.querySelectorAll('section');
+        const navLinks = document.querySelectorAll('.nav-link');
+
+        function updateActiveNav() {
+            let current = '';
+            sections.forEach(section => {
+                const sectionTop = section.getBoundingClientRect().top;
+                if (sectionTop <= 150) {
+                    current = section.getAttribute('id');
+                }
+            });
+
+            navLinks.forEach(link => {
+                link.classList.remove('active');
+                if (link.getAttribute('href') === `#${current}`) {
+                    link.classList.add('active');
+                }
+            });
+        }
+
+        window.addEventListener('scroll', updateActiveNav);
+
+        // Service tabs
+        const tabButtons = document.querySelectorAll('.tab-btn');
+        const serviceCards = document.querySelectorAll('.service-card');
+
+        tabButtons.forEach(btn => {
+            btn.addEventListener('click', () => {
+                // Update active button
+                tabButtons.forEach(b => b.classList.remove('active'));
+                btn.classList.add('active');
+
+                const category = btn.getAttribute('data-category');
+
+                // Filter services
+                serviceCards.forEach(card => {
+                    if (category === 'all' || card.getAttribute('data-category') === category) {
+                        card.style.display = 'block';
+                        setTimeout(() => {
+                            card.style.opacity = '1';
+                            card.style.transform = 'translateY(0)';
+                        }, 100);
+                    } else {
+                        card.style.opacity = '0';
+                        card.style.transform = 'translateY(20px)';
+                        setTimeout(() => {
+                            card.style.display = 'none';
+                        }, 300);
+                    }
+                });
+            });
+        });
+
+        // Modal functionality
+        const bookNowBtn = document.getElementById('book-now-btn');
+        const heroBookBtn = document.getElementById('hero-book-btn');
+        const closeModalBtn = document.getElementById('close-modal');
+        const bookingModal = document.getElementById('booking-modal');
+        const bookingForm = document.getElementById('booking-form');
+        const bookServiceBtns = document.querySelectorAll('.book-service');
+
+        function openModal(serviceName = '') {
+            bookingModal.classList.add('active');
+            document.body.style.overflow = 'hidden';
+
+            if (serviceName) {
+                const serviceSelect = document.getElementById('booking-service');
+                serviceSelect.value = serviceName;
+            }
+        }
+
+        function closeModal() {
+            bookingModal.classList.remove('active');
+            document.body.style.overflow = '';
+        }
+
+        bookNowBtn.addEventListener('click', () => openModal());
+        heroBookBtn.addEventListener('click', () => openModal());
+        closeModalBtn.addEventListener('click', closeModal);
+
+        // Close modal when clicking outside
+        bookingModal.addEventListener('click', (e) => {
+            if (e.target === bookingModal) {
+                closeModal();
+            }
+        });
+
+        // Service booking buttons
+        bookServiceBtns.forEach(btn => {
+            btn.addEventListener('click', () => {
+                const serviceName = btn.getAttribute('data-service');
+                openModal(serviceName);
+            });
+        });
+
+        // Form submissions
+        const contactForm = document.getElementById('contact-form');
+
+        function submitForm(formData, formType) {
+            let message = `New ${formType} Request:\n\n`;
+            message += `Name: ${formData.get('name')}\n`;
+            message += `Phone: ${formData.get('phone')}\n`;
+            if (formData.get('email')) message += `Email: ${formData.get('email')}\n`;
+            message += `Service: ${formData.get('service')}\n`;
+            if (formData.get('date')) message += `Date: ${formData.get('date')}\n`;
+            if (formData.get('message') || formData.get('notes')) {
+                message += `\nMessage/Notes:\n${formData.get('message') || formData.get('notes')}`;
+            }
+
+            const whatsappURL = `https://wa.me/254758256440?text=${encodeURIComponent(message)}`;
+            window.open(whatsappURL, '_blank');
+        }
+
+        contactForm.addEventListener('submit', (e) => {
+            e.preventDefault();
+            const formData = new FormData(contactForm);
+            submitForm(formData, 'Contact');
+            contactForm.reset();
+            alert('Thank you! Your message has been sent via WhatsApp.');
+        });
+
+        bookingForm.addEventListener('submit', (e) => {
+            e.preventDefault();
+            const formData = new FormData(bookingForm);
+            submitForm(formData, 'Booking');
+            bookingForm.reset();
+            closeModal();
+            alert('Thank you! Your booking request has been sent via WhatsApp.');
+        });
+
+        // Scroll reveal animations
+        const observerOptions = {
+            threshold: 0.1,
+            rootMargin: '0px 0px -50px 0px'
+        };
+
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.classList.add('revealed');
+                }
+            });
+        }, observerOptions);
+
+        document.querySelectorAll('.scroll-reveal').forEach(el => {
+            observer.observe(el);
+        });
+
+        // Set minimum date for booking
+        const today = new Date().toISOString().split('T')[0];
+        document.getElementById('booking-date').min = today;
+
+        // Keyboard navigation
+        document.addEventListener('keydown', (e) => {
+            if (e.key === 'Escape' && bookingModal.classList.contains('active')) {
+                closeModal();
+            }
+        });
+
+        // Initialize animations on load
+        window.addEventListener('load', () => {
+            updateActiveNav();
+        });
+        
+       
+  // Disable Right Click
+  document.addEventListener('contextmenu', event => event.preventDefault());
+
+  // Block some key shortcuts
+  document.onkeydown = function(e) {
+    if (e.keyCode == 123 || // F12
+        (e.ctrlKey && e.shiftKey && (e.keyCode == 'I'.charCodeAt(0) || e.keyCode == 'J'.charCodeAt(0))) || // Ctrl+Shift+I/J
+        (e.ctrlKey && e.keyCode == 'U'.charCodeAt(0))) { // Ctrl+U
+      return false;
+    }
+  }
+
+
+    </script>
+</body>
+
+</html>
